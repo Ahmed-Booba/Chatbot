@@ -262,3 +262,121 @@
 .message-appear {
   animation: pixel-pulse 0.3s ease-out;
 }
+
+/* Retro background styles */
+.retro-grid {
+  background-color: #1a1a2e;
+  background-image: 
+    linear-gradient(0deg, transparent 24%, rgba(233, 69, 96, 0.05) 25%, rgba(233, 69, 96, 0.05) 26%, transparent 27%, transparent 74%, rgba(233, 69, 96, 0.05) 75%, rgba(233, 69, 96, 0.05) 76%, transparent 77%, transparent),
+    linear-gradient(90deg, transparent 24%, rgba(233, 69, 96, 0.05) 25%, rgba(233, 69, 96, 0.05) 26%, transparent 27%, transparent 74%, rgba(233, 69, 96, 0.05) 75%, rgba(233, 69, 96, 0.05) 76%, transparent 77%, transparent);
+  background-size: 50px 50px;
+}
+
+/* Retro dither pattern background */
+.retro-dither {
+  background-color: #1a1a2e;
+  background-image: 
+    radial-gradient(circle at 1px 1px, #e94560 1px, transparent 1px);
+  background-size: 4px 4px;
+  background-position: 0 0;
+}
+
+/* Retro scanline background */
+.retro-scanlines {
+  background-color: #1a1a2e;
+  background-image: 
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0),
+      rgba(0, 0, 0, 0) 2px,
+      rgba(233, 69, 96, 0.03) 2px,
+      rgba(233, 69, 96, 0.03) 4px
+    );
+  background-size: 100% 4px;
+}
+
+/* Retro wavy background */
+.retro-wave {
+  background: linear-gradient(45deg, #1a1a2e 0%, #16213e 20%, #0f3460 40%, #16213e 60%, #1a1a2e 80%, #1a1a2e 100%);
+  background-size: 400% 400%;
+  animation: retro-wave-shift 15s ease infinite;
+}
+
+@keyframes retro-wave-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Retro 80s sunset background */
+.retro-sunset {
+  background: linear-gradient(180deg, 
+    #e94560 0%,
+    #e94560 15%,
+    #f0866d 30%,
+    #e8b454 50%,
+    #16213e 80%,
+    #0f3460 100%
+  );
+}
+
+/* Retro cyberpunk grid background */
+.retro-cyberpunk {
+  background-color: #0a0e27;
+  background-image: 
+    linear-gradient(0deg, transparent 24%, rgba(233, 69, 96, 0.15) 25%, rgba(233, 69, 96, 0.15) 26%, transparent 27%, transparent 74%, rgba(233, 69, 96, 0.15) 75%, rgba(233, 69, 96, 0.15) 76%, transparent 77%, transparent),
+    linear-gradient(90deg, transparent 24%, rgba(233, 69, 96, 0.15) 25%, rgba(233, 69, 96, 0.15) 26%, transparent 27%, transparent 74%, rgba(233, 69, 96, 0.15) 75%, rgba(233, 69, 96, 0.15) 76%, transparent 77%, transparent),
+    linear-gradient(0deg, transparent 24%, rgba(79, 52, 96, 0.1) 25%, rgba(79, 52, 96, 0.1) 26%, transparent 27%, transparent 74%, rgba(79, 52, 96, 0.1) 75%, rgba(79, 52, 96, 0.1) 76%, transparent 77%, transparent),
+    linear-gradient(90deg, transparent 24%, rgba(79, 52, 96, 0.1) 25%, rgba(79, 52, 96, 0.1) 26%, transparent 27%, transparent 74%, rgba(79, 52, 96, 0.1) 75%, rgba(79, 52, 96, 0.1) 76%, transparent 77%, transparent);
+  background-size: 50px 50px, 50px 50px, 10px 10px, 10px 10px;
+  background-position: 0 0, 0 0, 0 0, 0 0;
+}
+
+/* Retro VHS glitch background */
+.retro-vhs {
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 50%, #1a1a2e 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.retro-vhs::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    repeating-linear-gradient(
+      0deg,
+      rgba(233, 69, 96, 0.03) 0px,
+      transparent 1px,
+      transparent 2px,
+      rgba(233, 69, 96, 0.03) 3px
+    );
+  pointer-events: none;
+  animation: retro-vhs-glitch 0.15s infinite;
+}
+
+@keyframes retro-vhs-glitch {
+  0% {
+    transform: translateX(-2px);
+  }
+  50% {
+    transform: translateX(2px);
+  }
+  100% {
+    transform: translateX(-2px);
+  }
+}
+
+@keyframes scan {
+  0% { background-position: 0 0; }
+  100% { background-position: 0 100%; }
+}

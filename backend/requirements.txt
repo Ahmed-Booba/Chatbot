@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+google-genai
+sqlalchemy
+asyncpg
+alembic
+pydantic
+pydantic-settings
+psycopg2
+torch
+torchvision
+pillow
+python-multipart
